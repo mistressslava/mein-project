@@ -1,1 +1,2 @@
 My first Git project
+The second line of the file added
